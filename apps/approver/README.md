@@ -7,7 +7,7 @@ The server remains authoritative; the app contains no PayPal credentials or paym
 
 ## Local checks
 
-Use Flutter 3.47.8 from `.flutter-version` with Dart 3.13.7.
+Use Flutter 3.50.0 from `.flutter-version` with Dart 3.14.0.
 The lockfile pins the resolved plugin graph.
 From this directory:
 
