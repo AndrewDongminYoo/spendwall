@@ -60,7 +60,7 @@ Elapsed time and a successful health check alone do not establish uninterrupted 
 
 ## Prerequisites
 
-- Node.js 24.22.2 and pnpm 11.24.0, verified with `node --version` and `pnpm --version`.
+- Node.js 24.22.3 and pnpm 11.24.0, verified with `node --version` and `pnpm --version`.
 - Git, Docker CLI and a running local Docker daemon, verified with `git --version` and `docker info`.
 - Internet access for the repository, package registry and the first `postgres:17-alpine` image pull.
 - A terminal on the Docker host; the runner connects to a dynamically published loopback port.
