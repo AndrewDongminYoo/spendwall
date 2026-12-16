@@ -54,7 +54,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: flutter/flutter
-          ref: ab2912035e160d9cad6306df307576da6128ebdb # 3.50.0
+          ref: 493b58a7f990b9f69491a0116208c713946ece77 # 3.50.3
           path: .flutter-sdk
           fetch-depth: 0
           persist-credentials: false

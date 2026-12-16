@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:spendwall_approver/app.dart';
 import 'package:spendwall_approver/api.dart';
+import 'package:spendwall_approver/app.dart';
 import 'package:spendwall_approver/controller.dart';
 
 import 'support.dart' show ControlledGateway, ControlledBiometrics, MemoryStore;
