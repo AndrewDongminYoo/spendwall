@@ -119,7 +119,9 @@ AG Studio permits [local evaluation without a license](https://www.ag-grid.com/s
 Every deployment requires a license under the [enterprise license guidance](https://www.ag-grid.com/studio/react/enterprise-licence/).
 The timing concern was raised: a 45-day trial issued on October 15 would end before the issue's December 1–15 judging window.
 Issuance was deferred until November 1; a trial was requested on 2026-11-01.
-The issuance email states that the key expires on 16 December 2026, which covers the judging window.
+The issuance email stated that the key expired on 16 December 2026.
+The organizers asked for demos and trials to stay active until the winner announcement on 21 December, so a replacement trial key that expires on 1 January 2027 at 00:00 UTC was requested and deployed on 2026-12-16.
+The hosted demo has since been shut down; another deployment needs its own license.
 With the key set, it was observed that the local preview no longer showed the AG Studio watermark.
 Public deployment is not part of the local evaluation evidence.
 

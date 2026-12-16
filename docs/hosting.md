@@ -1,6 +1,7 @@
 # Hosted demo
 
 The hosted demo serves the read-only audit dashboard over synthetic data for [issue 20](https://github.com/AndrewDongminYoo/spendwall/issues/20).
+The deployment that ran for the hackathon has been shut down; this guide and `render.yaml` remain as a template for a new one.
 It is not a payment service: no hosted component holds PayPal or model credentials, and the PayPal sandbox token path is not hosted.
 The repository checks create no Render resources, public URL or paid plan.
 The existing token manager and separate W0 payment path are unchanged.
