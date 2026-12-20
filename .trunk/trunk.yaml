@@ -2,7 +2,7 @@
 # To learn more about the format of this file, see https://docs.trunk.io/reference/trunk-yaml
 version: 0.1
 cli:
-  version: 1.29.0
+  version: 1.31.0
   options:
     - commands: [ALL]
       args: --monitor=false
@@ -10,8 +10,8 @@ cli:
 plugins:
   sources:
     - id: trunk
-      ref: v1.11.0
-      uri: https://github.com/trunk-io/plugins
+      ref: v1.12.0-fork.1
+      uri: https://github.com/AndrewDongminYoo/trunk-plugins
 # Many linters and tools depend on runtimes - configure them here. (https://docs.trunk.io/runtimes)
 runtimes:
   enabled:
@@ -29,7 +29,7 @@ lint:
   disabled:
     - grype
   enabled:
-    - actionlint@1.7.12
+    - actionlint@1.17.0
     - checkov@3.4.3
     - cspell@10.4.0
     - git-diff-check
