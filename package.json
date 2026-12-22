@@ -41,7 +41,7 @@
   "devDependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
     "pg": "8.23.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "typescript": "7.0.2"
   }
 }
