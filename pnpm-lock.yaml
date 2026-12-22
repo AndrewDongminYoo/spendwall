@@ -46,8 +46,8 @@ importers:
   apps/dashboard:
     dependencies:
       ag-studio:
-        specifier: 3.1.0
-        version: 3.1.0
+        specifier: 4.0.0
+        version: 4.0.0
       ag-studio-react:
         specifier: 3.1.0
         version: 3.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -536,23 +536,44 @@ packages:
   ag-charts-community@14.3.0:
     resolution: {integrity: sha512-rrvL9hSEFOJ9Y3vKrChlekX4c4wV/zevNGdtufuSIgyDAEh6v8SVRz9DuUdZKhjo8xEXGEfdhbUNmjMHzyYFMQ==}
 
+  ag-charts-community@15.0.0:
+    resolution: {integrity: sha512-KQ4hco+mYP+lRjbgADx7PxEJ9sIgWTI5TB1+BZOYAPOkc/TNQFRELw9DUZumBzJoWv037LX1H76DYONlnNswFw==}
+
   ag-charts-core@14.3.0:
     resolution: {integrity: sha512-8RRcQlIplanR55Y+9x1Mg991zKpY/Wd+v5VyLEgpo7/ZM+1EwfqNf2vur0uj/QqTOUAbA5zJFTqArhOpOLMfKw==}
+
+  ag-charts-core@15.0.0:
+    resolution: {integrity: sha512-v8KCcM+GUatzRaMXhmFXwJ3X7lLJc9ZYNV8igl2tRaM0vHVSEFNUNPKSYQv3tu03OLxg4mKUS/YJYjoOpHj5QQ==}
 
   ag-charts-enterprise@14.3.0:
     resolution: {integrity: sha512-wpNwV4rQ27A+CbIXOAwYaCvjT7Hp/FYb+jy3R+SLfP1xuPISjw2kD7rNnHHwfWDn5dqrWNz7bemochlbJ72Q2A==}
 
+  ag-charts-enterprise@15.0.0:
+    resolution: {integrity: sha512-EFR0KgZ9gl/laQ9fiyu7GxwIksVpMcxnRasz0CdwnVDGh+2cxnomaafpcD3j0DA+NoNcDBza1q91YTPBWE+W3Q==}
+
   ag-charts-locale@14.3.0:
     resolution: {integrity: sha512-GnvnGooJyMjAVw3UxtzADsCi2aJQ9p+GsidmHC5KQcEvQCWEatzJ7Y1HFqpv05koM49caILtq1MLr7rYayzilQ==}
+
+  ag-charts-locale@15.0.0:
+    resolution: {integrity: sha512-t0vTn0c/BpzkWmF6Eww3bH+yGiDl4u7aJIZiFa52d5A+6kEZ4VZ3fT+4udI6lYfLylW9L9Yn7OezsQ9zI7lFng==}
 
   ag-charts-types@14.3.0:
     resolution: {integrity: sha512-6VtzUYBKN5mFY24/Eye3RUn1AAq7s+/B4hEu83ZOK/Pjqx26tHq2MoxiXlBE8F7oQO0VpjV5rZZaw6wxSpMNJg==}
 
+  ag-charts-types@15.0.0:
+    resolution: {integrity: sha512-L4f3T+Lh4ae8fTMN6eHkwxd4UYb4M1STNSZuBXpbMBJc0qVLTx23nUlvjbJ7aoFtkLoHlV0WnEgizfLJP4m/PQ==}
+
   ag-grid-community@36.3.0:
     resolution: {integrity: sha512-0JRaIwE82TuOcx+upA3OnTyhDAIUDqrMxLoBib6yVON0SyfICdpOnwD4QdiT0A1lgrC8SkzLBFRst73bTREF6Q==}
 
+  ag-grid-community@37.0.0:
+    resolution: {integrity: sha512-SE0FIZf7ThOEpxWdPjvf4extYWeMpCL9h/4r+m8On83SAzAeOo6Qss3AUNAYwQ+d4H1bsC5RNEaGwlTsm00KHg==}
+
   ag-grid-enterprise@36.3.0:
     resolution: {integrity: sha512-VZ1t+3MeoSFDlwMvacJbNu+A6b2gSceiaKh44c//DB4mZAMvKxsZAFCw4/51TAw/MkW5FKeVIwpUreHEemkf4g==}
+
+  ag-grid-enterprise@37.0.0:
+    resolution: {integrity: sha512-CR32PptDn1y/Oaocb4OHSHpUWgwVz/bR6varVyqqhpKs31rweF7yBZcyrmV+CcKK8F5nuQsE6QdpoHbogTsbzA==}
 
   ag-grid-react@36.3.0:
     resolution: {integrity: sha512-Ttpb5J7b3oun8AdzTrLnXd5iMyh/G3R1esdG3nXnrfPC4kzFsM3sD0/h/wATE3dw7MH1oEKERa7xvQ+8QLuk1A==}
@@ -563,6 +584,15 @@ packages:
   ag-stack@36.3.0:
     resolution: {integrity: sha512-KbX/b6cM0GIJ4cz6W3jk8YoDG/XpqOC4WurYl8CDuQtER2d4rihjPI4tOLN4LqS0yfVspZ31ED1273kfG+6m0w==}
 
+  ag-stack@37.0.0:
+    resolution: {integrity: sha512-/EI0CPsmFKY/9LbvHWR/jdqXeeXjht9aLQ6xTeI11JCp8l8JYu4eHSAT+fPo/DbT3+wiwN7hyjzgDUZemo7eqQ==}
+
+  ag-studio-core@4.0.0:
+    resolution: {integrity: sha512-+ew/iPM/3uIQ3M1LpxWFflMPlQ276qwaKUwBqUO3qnxY3YduaQoP+Uk2TIToOkKgiihUW6bw3Ke5+xDef9gbEg==}
+
+  ag-studio-engine@4.0.0:
+    resolution: {integrity: sha512-rJ/2+kvXrhryVaHUpVmP1n/kwfOlXcCpgj8d+m12zKi4YkkwFCAxD7E7/ixwdxjaemZMso5Lqphbi584y9yX9A==}
+
   ag-studio-react@3.1.0:
     resolution: {integrity: sha512-Rq32doIg2uKVj0JOlixX6L5zkQg5R7XCXB5IuBQikNe7P3Dju/i/8BqqJITp+j5ka8txPJaQJIQCequjJkG8xA==}
     peerDependencies:
@@ -571,6 +601,9 @@ packages:
 
   ag-studio@3.1.0:
     resolution: {integrity: sha512-TPPsCOPc+lst557EA4bsck8gsvJaA3p1bZ35q4T6+incCRE6lZtjG595QDQdHk+F/5x37O4fOd2ynuR3vO3GGQ==}
+
+  ag-studio@4.0.0:
+    resolution: {integrity: sha512-lSFUIki4gckP+07nw99MbHEzjBdiNjeAOswaQKkYfdnA5YVpvYtyPzWcmF1qwFLsO5NT/9K3g7M5RPugaYeLPw==}
 
   agent-base@7.1.4:
     resolution: {integrity: sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==}
@@ -1660,23 +1693,47 @@ snapshots:
       ag-charts-locale: 14.3.0
       ag-charts-types: 14.3.0
 
+  ag-charts-community@15.0.0:
+    dependencies:
+      ag-charts-core: 15.0.0
+      ag-charts-locale: 15.0.0
+      ag-charts-types: 15.0.0
+
   ag-charts-core@14.3.0:
     dependencies:
       ag-charts-types: 14.3.0
+
+  ag-charts-core@15.0.0:
+    dependencies:
+      ag-charts-types: 15.0.0
 
   ag-charts-enterprise@14.3.0:
     dependencies:
       ag-charts-community: 14.3.0
       ag-charts-core: 14.3.0
 
+  ag-charts-enterprise@15.0.0:
+    dependencies:
+      ag-charts-community: 15.0.0
+      ag-charts-core: 15.0.0
+
   ag-charts-locale@14.3.0: {}
 
+  ag-charts-locale@15.0.0: {}
+
   ag-charts-types@14.3.0: {}
+
+  ag-charts-types@15.0.0: {}
 
   ag-grid-community@36.3.0:
     dependencies:
       ag-charts-types: 14.3.0
       ag-stack: 36.3.0
+
+  ag-grid-community@37.0.0:
+    dependencies:
+      ag-charts-types: 15.0.0
+      ag-stack: 37.0.0
 
   ag-grid-enterprise@36.3.0:
     dependencies:
@@ -1686,6 +1743,14 @@ snapshots:
       ag-charts-community: 14.3.0
       ag-charts-enterprise: 14.3.0
 
+  ag-grid-enterprise@37.0.0:
+    dependencies:
+      ag-grid-community: 37.0.0
+      ag-stack: 37.0.0
+    optionalDependencies:
+      ag-charts-community: 15.0.0
+      ag-charts-enterprise: 15.0.0
+
   ag-grid-react@36.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       ag-grid-community: 36.3.0
@@ -1694,6 +1759,19 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
 
   ag-stack@36.3.0: {}
+
+  ag-stack@37.0.0: {}
+
+  ag-studio-core@4.0.0:
+    dependencies:
+      ag-stack: 37.0.0
+      tslib: 2.9.1
+
+  ag-studio-engine@4.0.0:
+    dependencies:
+      ag-stack: 37.0.0
+      ag-studio-core: 4.0.0
+      tslib: 2.9.1
 
   ag-studio-react@3.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
@@ -1709,6 +1787,15 @@ snapshots:
       ag-charts-enterprise: 14.3.0
       ag-grid-enterprise: 36.3.0
       ag-stack: 36.3.0
+      tslib: 2.9.1
+
+  ag-studio@4.0.0:
+    dependencies:
+      ag-charts-enterprise: 15.0.0
+      ag-grid-enterprise: 37.0.0
+      ag-stack: 37.0.0
+      ag-studio-core: 4.0.0
+      ag-studio-engine: 4.0.0
       tslib: 2.9.1
 
   agent-base@7.1.4: {}
