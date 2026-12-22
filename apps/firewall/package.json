@@ -8,18 +8,18 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
-    "@nestjs/common": "12.3.3",
-    "@nestjs/core": "12.3.3",
-    "@nestjs/platform-express": "12.3.3",
-    "google-auth-library": "11.3.3",
-    "jose": "6.2.15",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@nestjs/common": "12.7.3",
+    "@nestjs/core": "12.7.3",
+    "@nestjs/platform-express": "12.7.3",
+    "google-auth-library": "11.4.1",
+    "jose": "6.3.1",
     "pg": "8.23.1",
     "reflect-metadata": "0.2.2",
     "rxjs": "7.8.2"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.5",
     "@types/pg": "8.23.1"
   }
 }
