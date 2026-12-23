@@ -1,6 +1,6 @@
-FROM node:24.22.3-bookworm-slim AS build
+FROM node:26.15.1-bookworm-slim AS build
 WORKDIR /app
-RUN npm install --global pnpm@11.24.0
+RUN npm install --global pnpm@12.30.1
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .node-version ./
 COPY apps/firewall/package.json apps/firewall/package.json
 COPY apps/dashboard/package.json apps/dashboard/package.json
@@ -21,7 +21,7 @@ COPY tsconfig.base.json ./
 ARG VITE_AG_STUDIO_LICENSE_KEY=""
 RUN pnpm --filter @spendwall/dashboard build
 
-FROM node:24.22.3-bookworm-slim AS runtime
+FROM node:26.15.1-bookworm-slim AS runtime
 WORKDIR /app
 ENV NODE_ENV=production
 COPY --from=build --chown=node:node /app /app

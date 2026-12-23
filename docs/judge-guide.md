@@ -35,7 +35,7 @@ They cover the synthetic dashboard and writer, not PayPal Sandbox token renewal,
 
 ## Prerequisites
 
-- Node.js 24.22.3 and pnpm 11.24.0, verified with `node --version` and `pnpm --version`.
+- Node.js 26.15.1 and pnpm 12.30.1, verified with `node --version` and `pnpm --version`.
 - Git, Docker CLI and a running local Docker daemon, verified with `git --version` and `docker info`.
 - Internet access for the repository, package registry and the first `postgres:17-alpine` image pull.
 - A terminal on the Docker host; the runner connects to a dynamically published loopback port.
