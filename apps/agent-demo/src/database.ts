@@ -16,14 +16,14 @@ export async function withDemoDatabase<T>(
     });
     if (result.status !== 0)
       throw new Error(
-        `Demo Docker ${args[0]} failed. Start Docker with postgres:17-alpine available.`,
+        `Demo Docker ${args[0]} failed. Start Docker with postgres:19-alpine available.`,
       );
     return result.stdout.trim();
   }
   let started = false;
   try {
     signal?.throwIfAborted();
-    const image = 'postgres:17-alpine';
+    const image = 'postgres:19-alpine';
     const cached = spawnSync('docker', ['image', 'inspect', image], {
       stdio: 'ignore',
       timeout: 30_000,
