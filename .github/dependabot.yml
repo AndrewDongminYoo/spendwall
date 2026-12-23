@@ -23,6 +23,12 @@ updates:
       day: monday
       timezone: Asia/Seoul
     open-pull-requests-limit: 2
+    ignore:
+      # ag-studio 4.0.0 breaks dashboard typecheck under exactOptionalPropertyTypes (#138).
+      # update-types limits this to version updates; security updates still open.
+      - dependency-name: ag-studio
+        update-types:
+          - version-update:semver-major
     groups:
       npm-minor-patch:
         patterns:
@@ -143,6 +149,12 @@ updates:
       day: monday
       timezone: Asia/Seoul
     open-pull-requests-limit: 2
+    ignore:
+      # PostgreSQL major upgrades require an explicit data migration, not Dependabot (#135).
+      # update-types limits this to version updates; security updates still open.
+      - dependency-name: postgres
+        update-types:
+          - version-update:semver-major
     groups:
       docker-compose-minor-patch:
         patterns:
