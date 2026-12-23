@@ -18,6 +18,9 @@ docker compose --env-file .env.example exec -T postgres \
   psql -U spendwall -d spendwall -v ON_ERROR_STOP=1 < migrations/001-audit.sql
 ```
 
+The Compose database uses PostgreSQL 19, which cannot open a data volume that PostgreSQL 17 created.
+If an older `postgres-data` volume exists, remove it with `docker compose --env-file .env.example down -v` before the first start, or dump and restore the data you need to keep.
+
 The migration creates an unprivileged NOLOGIN group named `spendwall_audit_app_` followed by the first 40 hexadecimal characters of the current database name's SHA-256 hash.
 [PostgreSQL roles are shared across databases in a cluster](https://www.postgresql.org/docs/17/database-roles.html), so a fixed group name would reuse memberships across deployments.
 As the schema owner, run `SELECT audit.app_role()` in the target database to obtain its exact group name, then grant that group only to the corresponding unprivileged application login.
