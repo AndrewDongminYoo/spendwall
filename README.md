@@ -1,5 +1,10 @@
 # Spendwall
 
+> [!NOTE]
+> This repository is archived.
+> Spendwall was built for the PayPal AI Hackathon 2026, and no further updates are planned.
+> The dependencies were brought up to date before archiving, and the local demo below still runs.
+
 A deterministic payment policy firewall that checks an AI support agent's refund requests before execution.
 
 An injected ticket or an agent loop should not become permission to move money.
