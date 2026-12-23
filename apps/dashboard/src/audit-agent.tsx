@@ -5,13 +5,20 @@ import {
   AgStudioModuleRegistry,
   createAiHarness,
 } from 'ag-studio';
-import type { AgAiChatSession, AgAiHarness, AgStudioCommon } from 'ag-studio';
+import type {
+  AgAiChatSession,
+  AgAiHarness,
+  AgDefaultRegistry,
+  AgStudioCommon,
+} from 'ag-studio';
 import { auditPrompts } from '../../firewall/src/dashboard/query-contract.ts';
 import type { AuditResult } from '../../firewall/src/dashboard/query-contract.ts';
 import { auditRunner, queryView } from './audit-runner.ts';
 import { theme } from './studio.tsx';
 
 AgStudioModuleRegistry.registerModules([AgStudioAiModule]);
+// The React studio accepts only registries whose panel options carry a component, so the default panels are left out.
+type AuditRegistry = Omit<AgDefaultRegistry, 'panels'>;
 const empty = queryView(null);
 
 export function AuditAgent({
@@ -213,7 +220,7 @@ export function AuditAgent({
         </div>
       )}
       <div style={{ display: result ? 'block' : 'none' }}>
-        <AgStudio
+        <AgStudio<AuditRegistry>
           data={empty.data}
           initialState={empty.state}
           ai={() => {

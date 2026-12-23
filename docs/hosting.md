@@ -111,7 +111,7 @@ It stops writing once the audit table holds 9,000 rows, below the dashboard's 10
 
 ## Render template and release gate
 
-`render.yaml` defines the dashboard web service, the synthetic writer cron job (every two hours) and PostgreSQL 17, all in Singapore.
+`render.yaml` defines the dashboard web service, the synthetic writer cron job (every two hours) and PostgreSQL 18, all in Singapore.
 The free Render Postgres plan expires 30 days after creation ([Render free plans](https://render.com/docs/free), read on 2026-11-01), which would end before the December 1–15 judging window, so the template uses paid plans.
 The compute plans and 1 GB database storage are planning defaults, not a guaranteed bill; confirm the current total in the Render dashboard before applying the Blueprint.
 Storage autoscaling and commit-triggered deployments are disabled; PostgreSQL external ingress is closed.

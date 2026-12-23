@@ -54,7 +54,7 @@ function docker(...args) {
   const result = spawnSync('docker', args, { encoding: 'utf8' });
   if (result.status !== 0)
     throw new Error(
-      `Docker ${args[0]} failed; a local Docker daemon and postgres:17-alpine are required.`,
+      `Docker ${args[0]} failed; a local Docker daemon and postgres:18-alpine are required.`,
     );
   return result.stdout.trim();
 }
@@ -74,7 +74,7 @@ try {
     'POSTGRES_DB=spendwall_audit_test',
     '-p',
     '127.0.0.1::5432',
-    'postgres:17-alpine',
+    'postgres:18-alpine',
   );
   started = true;
   const port = docker('port', name, '5432/tcp').split(':').at(-1);

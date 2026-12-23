@@ -35,9 +35,9 @@ They cover the synthetic dashboard and writer, not PayPal Sandbox token renewal,
 
 ## Prerequisites
 
-- Node.js 24.22.3 and pnpm 11.24.0, verified with `node --version` and `pnpm --version`.
+- Node.js 26.15.1 and pnpm 12.30.1, verified with `node --version` and `pnpm --version`.
 - Git, Docker CLI and a running local Docker daemon, verified with `git --version` and `docker info`.
-- Internet access for the repository, package registry and the first `postgres:17-alpine` image pull.
+- Internet access for the repository, package registry and the first `postgres:18-alpine` image pull.
 - A terminal on the Docker host; the runner connects to a dynamically published loopback port.
   A remote Docker daemon is not supported by this Quickstart.
 
@@ -77,7 +77,7 @@ Do not use the synthetic ledger lifecycle as production recovery guidance.
 | ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Node/pnpm version mismatch   | Use the pinned versions before installing packages                                                                                                              |
 | Docker unavailable           | Start the local daemon and confirm `docker info` succeeds                                                                                                       |
-| Image pull failure           | Run `docker pull postgres:17-alpine`, then retry; the runner's uncached download has a five-minute deadline                                                     |
+| Image pull failure           | Run `docker pull postgres:18-alpine`, then retry; the runner's uncached download has a five-minute deadline                                                     |
 | Dependency download failure  | Check registry/network access and repeat the frozen install                                                                                                     |
 | Scenario does not print PASS | Preserve the output and stop; do not substitute a successful screenshot for the failing run                                                                     |
 | Process was forcibly killed  | Inspect `docker ps -a --filter name=spendwall-demo-` and the `spendwall.demo.pid` label; remove only the stopped run's exact container after checking ownership |

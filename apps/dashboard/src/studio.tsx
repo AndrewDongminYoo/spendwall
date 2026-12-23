@@ -16,7 +16,7 @@ export type Stats = Omit<DashboardData, 'audit'> & {
   policy_preview_mode?: 'claude' | 'synthetic' | 'disabled';
 };
 type BudgetDefinition = AgBaseWidgetDefinition<'spendwall-budget'>;
-interface Registry extends Omit<AgDefaultRegistry, 'widgets'> {
+interface Registry extends Omit<AgDefaultRegistry, 'widgets' | 'panels'> {
   widgets: readonly (AgDefaultWidgetDefinition | BudgetDefinition)[];
 }
 const money = (value: number) =>

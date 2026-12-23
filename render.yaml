@@ -44,5 +44,5 @@ databases:
     storageAutoscalingEnabled: false
     region: singapore
     databaseName: spendwall
-    postgresMajorVersion: '17'
+    postgresMajorVersion: '18'
     ipAllowList: []

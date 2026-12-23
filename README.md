@@ -1,5 +1,10 @@
 # Spendwall
 
+> [!NOTE]
+> This repository is archived.
+> Spendwall was built for the PayPal AI Hackathon 2026, and no further updates are planned.
+> The dependencies were brought up to date before archiving, and the local demo below still runs.
+
 A deterministic payment policy firewall that checks an AI support agent's refund requests before execution.
 
 An injected ticket or an agent loop should not become permission to move money.
@@ -12,7 +17,7 @@ Start with the [judge guide](docs/judge-guide.md) and [threat model](docs/threat
 
 ## Quickstart
 
-Install Node.js **24.22.3**, pnpm **11.24.0**, Git and Docker with its daemon running.
+Install Node.js **26.15.1**, pnpm **12.30.1**, Git and Docker with its daemon running.
 These versions are pinned in `.node-version` and `package.json`.
 No PayPal or Claude credentials are needed for this path.
 
