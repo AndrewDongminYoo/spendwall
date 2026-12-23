@@ -18,11 +18,11 @@ docker compose --env-file .env.example exec -T postgres \
   psql -U spendwall -d spendwall -v ON_ERROR_STOP=1 < migrations/001-audit.sql
 ```
 
-The Compose database uses PostgreSQL 19, which cannot open a data volume that PostgreSQL 17 created.
+The Compose database uses PostgreSQL 18, the newest major version Render offers, and cannot open a data volume that PostgreSQL 17 created.
 If an older `postgres-data` volume exists, remove it with `docker compose --env-file .env.example down -v` before the first start, or dump and restore the data you need to keep.
 
 The migration creates an unprivileged NOLOGIN group named `spendwall_audit_app_` followed by the first 40 hexadecimal characters of the current database name's SHA-256 hash.
-[PostgreSQL roles are shared across databases in a cluster](https://www.postgresql.org/docs/17/database-roles.html), so a fixed group name would reuse memberships across deployments.
+[PostgreSQL roles are shared across databases in a cluster](https://www.postgresql.org/docs/18/database-roles.html), so a fixed group name would reuse memberships across deployments.
 As the schema owner, run `SELECT audit.app_role()` in the target database to obtain its exact group name, then grant that group only to the corresponding unprivileged application login.
 Use distinct application logins for separate deployments and a different trusted schema owner; never run the app with the Compose owner login.
 The database name is part of this role assignment; renaming or restoring into a different database requires reviewing and replacing its audit-role grants.
@@ -175,7 +175,7 @@ external anchoring is required. This command cannot recover deleted data.
 pnpm test:audit:postgres
 ```
 
-This command creates a uniquely named `--rm` Postgres 17 container, loopback-only
+This command creates a uniquely named `--rm` Postgres 18 container, loopback-only
 random port, a test-only database and synthetic data; it removes that container
 when finished. It does not reuse the Compose volume or a configured app URL.
 Docker must be available; missing Docker fails rather than pretending to pass.

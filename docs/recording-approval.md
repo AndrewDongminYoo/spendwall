@@ -6,7 +6,7 @@ This prepares the server side of scene 4. On 2026-10-27 an iPhone 16 Pro install
 
 ## Reproduce locally without device credentials
 
-Use Node from `.node-version`, pnpm from `package.json`, and a running Docker daemon with `postgres:19-alpine` available:
+Use Node from `.node-version`, pnpm from `package.json`, and a running Docker daemon with `postgres:18-alpine` available:
 
 ```sh
 pnpm install --frozen-lockfile

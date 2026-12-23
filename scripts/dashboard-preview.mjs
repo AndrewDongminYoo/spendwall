@@ -52,7 +52,7 @@ try {
     'POSTGRES_DB=spendwall_audit_test',
     '-p',
     '127.0.0.1::5432',
-    'postgres:19-alpine',
+    'postgres:18-alpine',
   );
   started = true;
   const port = docker('port', name, '5432/tcp').split(':').at(-1),

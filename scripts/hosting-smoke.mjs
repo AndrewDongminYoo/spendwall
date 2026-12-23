@@ -118,7 +118,7 @@ try {
     '127.0.0.1::5432',
     '-p',
     '127.0.0.1::10000',
-    'postgres:19-alpine',
+    'postgres:18-alpine',
   );
   names.push(dbName);
   const dbPort = docker('port', dbName, '5432/tcp').split(':').at(-1);

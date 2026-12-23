@@ -20,7 +20,7 @@ If direct refund receipt persistence fails after execution, the tool retains the
 The runner can call `recoverReconciliation(executionId)` to retry only that receipt write; this capability is not an agent tool and never resubmits a refund.
 The recovery queue lasts only for this disposable demo session; it is not production restart recovery.
 No PayPal credentials or `.env` files are read.
-Each invocation owns a disposable `postgres:19-alpine` container and temporary refund ledgers.
+Each invocation owns a disposable `postgres:18-alpine` container and temporary refund ledgers.
 If the image is not cached, a separate cancellable download has a five-minute deadline before container startup.
 
 | Scenario    | Expected result                                                                                                                                                                                                      |
